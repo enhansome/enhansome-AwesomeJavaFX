@@ -84,7 +84,7 @@
             "open_issues": 19,
             "owner": "mkpaz",
             "repo": "atlantafx",
-            "stars": 1473,
+            "stars": 1475,
             "topics": [
               "controls",
               "css",
@@ -521,7 +521,7 @@
             "open_issues": 3,
             "owner": "tanhuang2016",
             "repo": "RedisFX",
-            "stars": 517,
+            "stars": 518,
             "topics": [
               "gui",
               "java",
@@ -2559,11 +2559,11 @@
             "id": 37844001,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T13:36:21Z",
-            "open_issues": 544,
+            "last_commit": "2026-11-28T12:26:22Z",
+            "open_issues": 552,
             "owner": "HMCL-dev",
             "repo": "HMCL",
-            "stars": 11088,
+            "stars": 11103,
             "topics": [
               "javafx",
               "minecraft",
@@ -2584,11 +2584,11 @@
             "id": 98499283,
             "language": "Java",
             "license": "MIT",
-            "last_commit": "2026-11-26T08:12:04Z",
+            "last_commit": "2026-11-28T05:09:26Z",
             "open_issues": 60,
             "owner": "Col-E",
             "repo": "Recaf",
-            "stars": 7491,
+            "stars": 7493,
             "topics": [
               "agent",
               "asm",
@@ -2624,7 +2624,7 @@
             "open_issues": 0,
             "owner": "vran-dev",
             "repo": "PrettyZoo",
-            "stars": 3225,
+            "stars": 3224,
             "topics": [
               "gui",
               "java",
@@ -2780,7 +2780,7 @@
             "open_issues": 6,
             "owner": "mindolph",
             "repo": "Mindolph",
-            "stars": 205,
+            "stars": 206,
             "topics": [
               "csv",
               "freemind",
@@ -3024,7 +3024,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:25:08.041Z",
+    "last_updated": "2026-11-29T03:24:11.976Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome JavaFX libraries, books, frameworks, etc...",
