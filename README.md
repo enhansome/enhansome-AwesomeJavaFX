@@ -22,7 +22,7 @@ A curated list of awesome JavaFX frameworks, libraries, books etc... .
 ## Libraries, Tools and Projects
 
 * [TilesFX](https://github.com/HanSolo/tilesfx) ⭐ 1,513 | 🐛 23 | 🌐 Java | 📅 2024-10-28 - A JavaFX library containing tiles for Dashboards.
-* [QuPath](https://github.com/qupath/qupath) ⭐ 1,478 | 🐛 36 | 🌐 Java | 📅 2026-11-27 - Open source software for bioimage analysis.
+* [QuPath](https://github.com/qupath/qupath) ⭐ 1,479 | 🐛 36 | 🌐 Java | 📅 2026-11-27 - Open source software for bioimage analysis.
 * [AtlantaFX](https://github.com/mkpaz/atlantafx) ⭐ 1,475 | 🐛 19 | 🌐 Java | 📅 2026-09-28 - Modern JavaFX CSS theme collection with additional controls.
 * [MaterialFX](https://github.com/palexdev/MaterialFX) ⭐ 1,433 | 🐛 26 | 🌐 Java | 📅 2026-10-14 - A new well documented and actively developed library which brings material design components to JavaFX and much more.
 * [RichTextFX](https://github.com/TomasMikula/RichTextFX) ⭐ 1,342 | 🐛 107 | 🌐 Java | 📅 2026-11-27 - Rich-text area for JavaFX.
@@ -33,17 +33,17 @@ A curated list of awesome JavaFX frameworks, libraries, books etc... .
 * [Medusa](https://github.com/HanSolo/Medusa) ⭐ 740 | 🐛 36 | 🌐 Java | 📅 2024-08-21 - A JavaFX library for Gauges. The main focus of this project is to provide Gauges that can be configured in multiple ways.
 * [FXLauncher](https://github.com/edvin/fxlauncher) ⭐ 730 | 🐛 56 | 🌐 Java | 📅 2021-01-10 - Auto updating launcher for JavaFX Applications. Combined with JavaFX native packaging, you get a native installer with automatic app updates.
 * [FormsFX](https://github.com/dlemmermann/FormsFX) ⭐ 704 | 🐛 22 | 🌐 Java | 📅 2026-03-09 - A framework for easily creating forms for a JavaFX UI.
-* [GemsFX](https://github.com/dlsc-software-consulting-gmbh/GemsFX) ⭐ 626 | 🐛 0 | 🌐 Java | 📅 2026-11-20 - A small library with useful controls: an on-screen keyboard, a PDF viewer control, and some more.
+* [GemsFX](https://github.com/dlsc-software-consulting-gmbh/GemsFX) ⭐ 627 | 🐛 0 | 🌐 Java | 📅 2026-11-20 - A small library with useful controls: an on-screen keyboard, a PDF viewer control, and some more.
 * [ChartFx](https://github.com/GSI-CS-CO/chart-fx) ⭐ 616 | 🐛 29 | 🌐 Java | 📅 2026-11-19 - ChartFx is a scientific charting library developed at [GSI](https://www.gsi.de/en) for \[FAIR] (<https://www.gsi.de/en/researchaccelerators/fair.htm>) with focus on performance optimised real-time data visualisation for data sets with up to millions of data point.
-* [PreferencesFX](https://github.com/dlemmermann/PreferencesFX) ⭐ 606 | 🐛 37 | 🌐 Java | 📅 2026-04-10 - A library to easily create a UI for application settings / preferences.
+* [PreferencesFX](https://github.com/dlemmermann/PreferencesFX) ⭐ 607 | 🐛 37 | 🌐 Java | 📅 2026-04-10 - A library to easily create a UI for application settings / preferences.
 * [Ikonli](https://github.com/kordamp/ikonli) ⭐ 596 | 🐛 25 | 🌐 Java | 📅 2026-10-13 - Ikonli provides icon packs that can be used in Java applications. Currently Swing and JavaFX UI toolkits are supported.
 * [Getdown](https://github.com/threerings/getdown) ⭐ 527 | 🐛 49 | 🌐 Java | 📅 2026-11-06 - Getdown is a system for deploying Java applications to end-user computers, as well as keeping those applications up to date.
 * [RxJavaFX: JavaFX bindings for RxJava](https://github.com/ReactiveX/RxJavaFX) ⭐ 523 | 🐛 18 | 🌐 Java | 📅 2021-09-09 - RxJavaFX is a simple API to convert JavaFX events into RxJava Observables and vice versa. It also has a scheduler to safely move emissions to the JavaFX Event Dispatch Thread.
 * [AnimateFX](https://github.com/Typhon0/AnimateFX) ⭐ 520 | 🐛 1 | 🌐 Java | 📅 2026-05-29 - A JavaFX library containing ready-to-use animations.
-* [RedisDesktopManagerFX](https://github.com/tanhuang2016/RedisDesktopManagerFX) ⭐ 518 | 🐛 3 | 🌐 Java | 📅 2026-06-27 - RedisDesktopManagerFX is a simple Redis GUI created by JavaFX.
+* [RedisDesktopManagerFX](https://github.com/tanhuang2016/RedisDesktopManagerFX) ⭐ 520 | 🐛 3 | 🌐 Java | 📅 2026-06-27 - RedisDesktopManagerFX is a simple Redis GUI created by JavaFX.
 * [Maven jpackage Template](https://github.com/wiverson/maven-jpackage-template) ⭐ 387 | 🐛 10 | 🌐 Java | 📅 2022-10-11 - GitHub template. Use Maven, jlink and jpackage to produce JavaFX macOS, Windows and Linux installers via GitHub Actions.
 * [ReactFX](https://github.com/TomasMikula/ReactFX) ⭐ 382 | 🐛 25 | 🌐 Java | 📅 2025-08-07 - Reactive event streams, observable values and more for JavaFX.
-* [FXTrayIcon](https://github.com/dustinkredmond/FXTrayIcon) ⭐ 367 | 🐛 1 | 🌐 Java | 📅 2026-07-09 - System TrayIcon implementation for JavaFX that allows developers to use native JavaFX MenuItems and not have to worry with AWT or Swing.
+* [FXTrayIcon](https://github.com/dustinkredmond/FXTrayIcon) ⭐ 368 | 🐛 1 | 🌐 Java | 📅 2026-07-09 - System TrayIcon implementation for JavaFX that allows developers to use native JavaFX MenuItems and not have to worry with AWT or Swing.
 * [VWorkflows](https://github.com/miho/VWorkflows) ⭐ 308 | 🐛 18 | 🌐 Java | 📅 2022-07-17 - Interactive flow/graph visualization for building domain specific visual programming environments. Provides UI bindings for JavaFX.
 * [FXRibbon](https://github.com/dukke/FXRibbon) ⭐ 268 | 🐛 11 | 🌐 Java | 📅 2021-02-20 - Microsoft like Ribbon control for Java (JavaFX).
 * [ValidatorFX](https://github.com/effad/ValidatorFX) ⭐ 254 | 🐛 2 | 🌐 Java | 📅 2026-06-29 - A validation library for JavaFX.
@@ -52,9 +52,9 @@ A curated list of awesome JavaFX frameworks, libraries, books etc... .
 * [AnchorFX](https://github.com/alexbodogit/AnchorFX) ⭐ 210 | 🐛 23 | 🌐 Java | 📅 2019-01-24 - Docking framework for JavaFX platform.
 * [Flowless](https://github.com/TomasMikula/Flowless) ⭐ 206 | 🐛 22 | 🌐 Java | 📅 2025-08-15 - Efficient VirtualFlow for JavaFX.
 * [CustomStage](https://github.com/Oshan96/CustomStage) ⭐ 205 | 🐛 8 | 🌐 Java | 📅 2021-10-17 - CustomStage is a fully customizable Undecorated JavaFX stage (window) with amazing features.
-* [graph editor](https://github.com/eckig/graph-editor) ⭐ 203 | 🐛 0 | 🌐 Java | 📅 2026-11-23 - A library for creating and editing graph-like diagrams in JavaFX.
+* [graph editor](https://github.com/eckig/graph-editor) ⭐ 203 | 🐛 3 | 🌐 Java | 📅 2026-11-30 - A library for creating and editing graph-like diagrams in JavaFX.
 * [JCSG](https://github.com/miho/JCSG) ⭐ 197 | 🐛 23 | 🌐 Java | 📅 2023-06-03 - Java implementation of BSP based CSG (Constructive Solid Geometry).
-* [Animated](https://github.com/iAmGio/animated) ⭐ 195 | 🐛 1 | 🌐 Java | 📅 2023-10-28 - Implicit animations for JavaFX, inspired by Flutter.
+* [Animated](https://github.com/iAmGio/animated) ⭐ 196 | 🐛 1 | 🌐 Java | 📅 2023-10-28 - Implicit animations for JavaFX, inspired by Flutter.
 * [CssFX](https://github.com/McFoggy/cssfx) ⭐ 175 | 🐛 10 | 🌐 Java | 📅 2023-03-16 - Enhances developer productivity by providing JavaFX CSS reloading functionnality in a running application. Usable as standalone library or integrated in [Scenic View](#ScenicView).
 * [Actlist](https://github.com/actlist/actlist) ⭐ 154 | 🐛 2 | 🌐 Java | 📅 2023-12-17 - Actlist is a utility platform to execute your own action list easily and simply.
 * [FX-BorderlessScene](https://github.com/goxr3plus/FX-BorderlessScene) ⭐ 152 | 🐛 11 | 🌐 CSS | 📅 2023-11-17 - Undecorated JavaFX Scene with implemented move, resize, minimise, maximise, close and Windows Aero Snap controls.
@@ -64,7 +64,7 @@ A curated list of awesome JavaFX frameworks, libraries, books etc... .
 * [JideFX](https://github.com/jidesoft/jidefx-oss) ⭐ 108 | 🐛 21 | 🌐 Java | 📅 2015-07-22- JideFX Common Layer is a collection of various extensions and utilities for to JavaFX platform. The JideFX Common Layer is the equivalent to the JIDE Common Layer in the JIDE components for Swing.
 * [UndoFX](https://github.com/TomasMikula/UndoFX) ⭐ 108 | 🐛 4 | 🌐 Java | 📅 2025-06-24 - Undo manager for JavaFX.
 * [javafx-d3](https://github.com/stefaneidelloth/javafx-d3) ⭐ 104 | 🐛 2 | 🌐 Java | 📅 2018-07-03 - javafx-d3 provides a Java API for using the JavaScript library d3.js with JavaFx Applications.
-* [FXTaskbarProgressBar](https://github.com/Dansoftowner/FXTaskbarProgressBar) ⭐ 98 | 🐛 3 | 🌐 Java | 📅 2021-08-23 - A library for showing progress on the Windows taskbar.
+* [FXTaskbarProgressBar](https://github.com/Dansoftowner/FXTaskbarProgressBar) ⭐ 99 | 🐛 3 | 🌐 Java | 📅 2021-08-23 - A library for showing progress on the Windows taskbar.
 * [SmartCSVFX](https://github.com/frosch95/SmartCSV.fx) ⭐ 79 | 🐛 2 | 🌐 Java | 📅 2026-07-28 - A simple JavaFX application to load, save and edit a CSV file and provide a JSON configuration for columns to check the values in the columns.
 * [Kubed](https://github.com/hudsonb/kubed) ⭐ 76 | 🐛 2 | 🌐 Kotlin | 📅 2025-12-10 - A port of the popular Javascript library D3.js to Kotlin/JavaFX.
 * [DesktopPaneFX](https://github.com/aalmiray/desktoppanefx) ⭐ 74 | 🐛 8 | 🌐 Java | 📅 2022-01-01 - MDI components for JavaFX. Think JDesktopPane/JInternalFrame for JavaFX.
@@ -81,7 +81,7 @@ A curated list of awesome JavaFX frameworks, libraries, books etc... .
 * [LiveDirsFX](https://github.com/TomasMikula/LiveDirsFX) ⭐ 51 | 🐛 6 | 🌐 Java | 📅 2020-09-21 - Directory tree model for JavaFX that watches the filesystem for changes.
 * [Quarkus-fx](https://github.com/quarkiverse/quarkus-fx) ⭐ 50 | 🐛 7 | 🌐 Java | 📅 2026-11-27 - An extension to run JavaFX in a Quarkus application.
 * [FXParallax](https://github.com/dukke/FXParallax) ⭐ 46 | 🐛 1 | 🌐 Java | 📅 2022-09-30 - Parallax framework for Java (JavaFX).
-* [JSilhouette](https://github.com/aalmiray/jsilhouette) ⭐ 43 | 🐛 6 | 🌐 Java | 📅 2022-02-21 - JSilhouette provides additional shapes for Java applications.
+* [JSilhouette](https://github.com/aalmiray/jsilhouette) ⭐ 44 | 🐛 6 | 🌐 Java | 📅 2022-02-21 - JSilhouette provides additional shapes for Java applications.
 * [Component-Inspector](https://github.com/TangoraBox/ComponentInspector) ⭐ 40 | 🐛 2 | 🌐 Java | 📅 2022-06-08 - A tool to help you inspect the location and properties of certain components in a window hierarchy.
 * [ReactorFX](https://github.com/shadskii/ReactorFX) ⭐ 39 | 🐛 1 | 🌐 Java | 📅 2019-09-10 - ReactorFX integrates Project Reactor and JavaFX by providing a simple API to create reactive Flux from JavaFX Controls, Dialogs, Observables, and Collections.
 * [MonetFX](https://github.com/Glavo/MonetFX) ⭐ 33 | 🐛 0 | 🌐 Java | 📅 2026-03-09 - A JavaFX library implementing the Material Design 3 color system, with a demo application as an alternative to Material Theme Builder.
@@ -134,7 +134,7 @@ A curated list of awesome JavaFX frameworks, libraries, books etc... .
 ## Frameworks
 
 * [TornadoFX](https://github.com/edvin/tornadofx) ⚠️ Archived - Lightweight JavaFX Framework for Kotlin.
-* [cljfx](https://github.com/cljfx/cljfx) ⭐ 1,107 | 🐛 23 | 🌐 Clojure | 📅 2026-11-26 - Lightweight JavaFX Framework for Clojure
+* [cljfx](https://github.com/cljfx/cljfx) ⭐ 1,106 | 🐛 23 | 🌐 Clojure | 📅 2026-11-26 - Lightweight JavaFX Framework for Clojure
 * [mvvmFX](https://github.com/sialcasa/mvvmFX) ⭐ 523 | 🐛 97 | 🌐 Java | 📅 2023-07-04 - mvvm(fx) is an application framework which provides you necessary components to implement the MVVM pattern with JavaFX. [Apache License V2](https://www.apache.org/licenses/LICENSE-2.0).
 * [WorkbenchFX](https://github.com/dlemmermann/WorkbenchFX) ⭐ 504 | 🐛 17 | 🌐 Java | 📅 2026-08-13 - A lightweight RCP framework for JavaFX applications.
 * [SpringBoot-JavaFX-Support](https://github.com/roskenet/springboot-javafx-support) ⭐ 428 | 🐛 31 | 🌐 Java | 📅 2025-07-08 - Dependency Injection Support for JavaFX with Spring.
@@ -144,7 +144,7 @@ A curated list of awesome JavaFX frameworks, libraries, books etc... .
 * [DataFX](https://github.com/guigarage/DataFX) ⚠️ Archived - DataFX is a JavaFX frameworks that provides additional features to create MVC based applications in JavaFX by providing routing and a context for CDI.
 * [Basilisk](https://github.com/basilisk-fw/basilisk) ⭐ 61 | 🐛 1 | 🌐 Java | 📅 2022-04-30 - Desktop/Mobile JavaFX application framework. [Apache License V2](https://www.apache.org/licenses/LICENSE-2.0)
 * [APX](https://github.com/othreecodes/APX) ⭐ 46 | 🐛 2 | 🌐 Java | 📅 2026-10-04 - A JavaFX Library for Creating and Implementing MVC Type applications.
-* [TabShell](https://github.com/techsenger/tabshell) ⭐ 45 | 🐛 0 | 🌐 Java | 📅 2026-11-17 - TabShell is a platform for building tab-based applications in JavaFX, where an application is structured as a tree of MVP components. The platform provides classes for creating components, as well as ready-to-use dialogs, layouts, and devtools.
+* [TabShell](https://github.com/techsenger/tabshell) ⭐ 45 | 🐛 0 | 🌐 Java | 📅 2026-11-29 - TabShell is a platform for building tab-based applications in JavaFX, where an application is structured as a tree of MVP components. The platform provides classes for creating components, as well as ready-to-use dialogs, layouts, and devtools.
 * [ReactiveDeskFX](https://github.com/TangoraBox/ReactiveDeskFX) ⭐ 12 | 🐛 0 | 🌐 Java | 📅 2026-08-17 - JavaFX micro-framework to develop JavaFX components very fast with minimal code following MVVM architecture pattern with passive view.
 * [afterburner.fx](http://afterburner.adam-bien.com/) - afterburner.fx is a minimalistic (3 classes) JavaFX MVP framework based on Convention over Configuration and Dependency Injection.
 * [Dolphin Platform](https://github.com/canoo/dolphin-platform) - Dolphin Platform is a client / server frameworks that provides a async communication between a server and a client based on the remote presentation model pattern.
@@ -294,8 +294,8 @@ A curated list of awesome JavaFX frameworks, libraries, books etc... .
 
 *Real World Examples of JavaFX and Applications*
 
-* [Hello Minecraft! Launcher](https://github.com/huanghongxun/HMCL) ⭐ 11,103 | 🐛 552 | 🌐 Java | 📅 2026-11-28 - HMCL (Hello Minecraft! Launcher) is a cross-platform Minecraft launcher which supports Mod management, game customizing, auto installing (Forge, LiteLoader and OptiFine), modpack creating, UI customizing and so on. HMCL was developed based on Swing and migrated to JavaFX in v3.
-* [Recaf](https://github.com/Col-E/Recaf) ⭐ 7,493 | 🐛 60 | 🌐 Java | 📅 2026-11-28 - An easy to use modern Java bytecode editor.
+* [Hello Minecraft! Launcher](https://github.com/huanghongxun/HMCL) ⭐ 11,115 | 🐛 559 | 🌐 Java | 📅 2026-11-30 - HMCL (Hello Minecraft! Launcher) is a cross-platform Minecraft launcher which supports Mod management, game customizing, auto installing (Forge, LiteLoader and OptiFine), modpack creating, UI customizing and so on. HMCL was developed based on Swing and migrated to JavaFX in v3.
+* [Recaf](https://github.com/Col-E/Recaf) ⭐ 7,495 | 🐛 60 | 🌐 Java | 📅 2026-11-28 - An easy to use modern Java bytecode editor.
 * [PrettyZoo](https://github.com/vran-dev/PrettyZoo) ⚠️ Archived - Pretty nice Zookeeper GUI created by JavaFX & Apache Curator
 * [Everest](https://github.com/RohitAwate/Everest) ⭐ 822 | 🐛 8 | 🌐 Java | 📅 2022-11-16 - Everest (formerly RESTaurant) is an upcoming REST API testing client written in JavaFX. Looks like Postman but writen in Java.
 * [XR3Player](https://github.com/goxr3plus/XR3Player) ⭐ 772 | 🐛 29 | 🌐 Java | 📅 2025-04-28 - XR3Player is an opensource Java/JavaFX Media Player, WebBrowser, Media File Organizer, aiming to be something more than a Media Player.
@@ -329,4 +329,4 @@ Contributions are always welcome!
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._

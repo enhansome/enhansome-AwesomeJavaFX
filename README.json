@@ -46,7 +46,7 @@
             "open_issues": 36,
             "owner": "qupath",
             "repo": "qupath",
-            "stars": 1478,
+            "stars": 1479,
             "topics": [
               "bioimage-analysis",
               "bioimage-informatics",
@@ -339,7 +339,7 @@
             "open_issues": 0,
             "owner": "dlsc-software-consulting-gmbh",
             "repo": "GemsFX",
-            "stars": 626,
+            "stars": 627,
             "topics": []
           },
           "first_seen": "2026-08-28T06:26:18.132Z"
@@ -390,7 +390,7 @@
             "open_issues": 37,
             "owner": "dlsc-software-consulting-gmbh",
             "repo": "PreferencesFX",
-            "stars": 606,
+            "stars": 607,
             "topics": [
               "component",
               "framework",
@@ -521,7 +521,7 @@
             "open_issues": 3,
             "owner": "tanhuang2016",
             "repo": "RedisFX",
-            "stars": 518,
+            "stars": 520,
             "topics": [
               "gui",
               "java",
@@ -602,7 +602,7 @@
             "open_issues": 1,
             "owner": "dustinkredmond",
             "repo": "FXTrayIcon",
-            "stars": 367,
+            "stars": 368,
             "topics": [
               "awt",
               "awt-menuitems",
@@ -836,8 +836,8 @@
             "id": 27490105,
             "language": "Java",
             "license": "EPL-1.0",
-            "last_commit": "2026-11-23T09:16:51Z",
-            "open_issues": 0,
+            "last_commit": "2026-11-30T02:16:07Z",
+            "open_issues": 3,
             "owner": "eckig",
             "repo": "graph-editor",
             "stars": 203,
@@ -899,7 +899,7 @@
             "open_issues": 1,
             "owner": "iamgio",
             "repo": "animated",
-            "stars": 195,
+            "stars": 196,
             "topics": [
               "animated-javafx",
               "animation",
@@ -1156,7 +1156,7 @@
             "open_issues": 3,
             "owner": "Dansoftowner",
             "repo": "FXTaskbarProgressBar",
-            "stars": 98,
+            "stars": 99,
             "topics": [
               "bridj",
               "java",
@@ -1631,7 +1631,7 @@
             "open_issues": 6,
             "owner": "kordamp",
             "repo": "jsilhouette",
-            "stars": 43,
+            "stars": 44,
             "topics": []
           },
           "first_seen": "2026-08-28T06:26:18.132Z"
@@ -2252,7 +2252,7 @@
             "open_issues": 23,
             "owner": "cljfx",
             "repo": "cljfx",
-            "stars": 1107,
+            "stars": 1106,
             "topics": [
               "cljfx",
               "clojure",
@@ -2488,7 +2488,7 @@
             "id": 936262459,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-17T15:10:55Z",
+            "last_commit": "2026-11-29T22:13:43Z",
             "open_issues": 0,
             "owner": "techsenger",
             "repo": "shellfx",
@@ -2559,11 +2559,11 @@
             "id": 37844001,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T12:26:22Z",
-            "open_issues": 552,
+            "last_commit": "2026-11-30T02:06:01Z",
+            "open_issues": 559,
             "owner": "HMCL-dev",
             "repo": "HMCL",
-            "stars": 11103,
+            "stars": 11115,
             "topics": [
               "javafx",
               "minecraft",
@@ -2588,7 +2588,7 @@
             "open_issues": 60,
             "owner": "Col-E",
             "repo": "Recaf",
-            "stars": 7493,
+            "stars": 7495,
             "topics": [
               "agent",
               "asm",
@@ -3024,7 +3024,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:24:11.976Z",
+    "last_updated": "2026-11-30T03:51:56.851Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome JavaFX libraries, books, frameworks, etc...",
