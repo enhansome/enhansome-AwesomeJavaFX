@@ -46,7 +46,7 @@
             "open_issues": 36,
             "owner": "qupath",
             "repo": "qupath",
-            "stars": 1479,
+            "stars": 1480,
             "topics": [
               "bioimage-analysis",
               "bioimage-informatics",
@@ -84,7 +84,7 @@
             "open_issues": 19,
             "owner": "mkpaz",
             "repo": "atlantafx",
-            "stars": 1475,
+            "stars": 1477,
             "topics": [
               "controls",
               "css",
@@ -111,7 +111,7 @@
             "id": 304470748,
             "language": "Java",
             "license": "LGPL-3.0",
-            "last_commit": "2026-10-14T10:35:47Z",
+            "last_commit": "2026-11-30T23:02:15Z",
             "open_issues": 26,
             "owner": "palexdev",
             "repo": "MaterialFX",
@@ -836,8 +836,8 @@
             "id": 27490105,
             "language": "Java",
             "license": "EPL-1.0",
-            "last_commit": "2026-11-30T02:16:07Z",
-            "open_issues": 3,
+            "last_commit": "2026-11-30T07:23:23Z",
+            "open_issues": 0,
             "owner": "eckig",
             "repo": "graph-editor",
             "stars": 203,
@@ -2560,10 +2560,10 @@
             "language": "Java",
             "license": "GPL-3.0",
             "last_commit": "2026-11-30T02:06:01Z",
-            "open_issues": 559,
+            "open_issues": 564,
             "owner": "HMCL-dev",
             "repo": "HMCL",
-            "stars": 11115,
+            "stars": 11119,
             "topics": [
               "javafx",
               "minecraft",
@@ -2588,7 +2588,7 @@
             "open_issues": 60,
             "owner": "Col-E",
             "repo": "Recaf",
-            "stars": 7495,
+            "stars": 7498,
             "topics": [
               "agent",
               "asm",
@@ -3024,7 +3024,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T03:51:56.851Z",
+    "last_updated": "2026-12-01T11:23:01.617Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome JavaFX libraries, books, frameworks, etc...",
